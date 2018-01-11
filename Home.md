@@ -1,6 +1,6 @@
 # Welcome to Constellation ✨❤️🌈🚀
 
-### [FAQ](https://github.com/Constellation-Labs/constellation/wiki/FAQ)
+### [FAQ](https://github.com/Constellation-Labs/Whitepaper/wiki/FAQ)
  
 #### Basic Architecture
 ![Basic Architecture](https://github.com/Constellation-Labs/hylochain/blob/master/basic%20architecture%20-%20Page%201.svg)
