@@ -1,4 +1,6 @@
-# Welcome to Constellation ✨❤️🌈🚀
+# Welcome to Constellation ✨❤️🌈🚀\
+
+### [Installer] (https://github.com/Constellation-Labs/constellation/pull/35)
 
 ### [FAQ](https://github.com/Constellation-Labs/Whitepaper/wiki/FAQ)
  
