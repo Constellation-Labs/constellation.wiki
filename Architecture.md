@@ -55,4 +55,5 @@ Each service runs in parallel and is non blocking.
 - Does routing always go through a parent? Are child cluster transactions always gossiped to parents?
 - Do fascilitators only agree on checkpoint blocks not transaction blocks?
 - Do fascilitators broadcast checkpoint blocks to only parents or children also?
+- how does timing of transaction signing work if the receiver node is offline?
 
