@@ -1,0 +1,58 @@
+### Components:
+
+#### Data Structure:
+
+- extended trust chain (DAG)
+
+  - transaction blocks
+
+  - checkpoint blocks
+
+Append only to the local trust chain and read only for validation.
+
+#### Services:
+
+Each service runs in parallel and is non blocking.
+
+- Consensus
+  - a recursive loop running HufflePuff 
+    - an asynchronous byzantine consensus algorithm based on honeybadgerbft
+    - after each round of consensus a new round begins
+    - it is non blocking so transactions and validation can continue to happen
+  
+  - it's a deterministic algorithm to select checkpoint blocks and fascilitators for the next round of consensus
+
+  - consensus is met within each set of nodes at the same level
+  - fascilitators propose a set of checkpoint blocks, the set union from some threshold of nodes is taken 
+
+  - fascilitator selection uses:
+
+    -  a combination of temporal page rank and REGRET
+
+  - broadcasts checkpoint blocks to parent
+  
+
+- Validation
+
+    - needs to validate the entire counter party chain?
+
+- Transactions
+
+  - signs and sends transactions
+  - the receieving party also signs and adds this transaction to their local chain
+  - determines routing
+
+- Dynamic Partioning:
+  - maintains the state of the node and the DHT
+  - determines routing for a transaction or parent checkpoint broadcast
+  - For parent node types it determines if nodes should be kicking out of the DHT?
+  - Nodes leaving and joining different tiers and clusters depending on load and repuation.
+  
+  
+### Questions:
+- Do we need to send the entire history for validation of a transaction since we are dealing with currency? The checo paper seemed to imply so (total fork detection).
+- What happens when there is a conflict? Does each node overwrite it's chain with the consensus block? What happens to pending transaction blocks?
+- Does routing always go through a parent? Are child cluster transactions always gossiped to parents?
+- Do fascilitators only agree on checkpoint blocks not transaction blocks?
+- Do fascilitators broadcast checkpoint blocks to only parents or children also?
+
