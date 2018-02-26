@@ -17,11 +17,10 @@ Each service runs in parallel and is non blocking.
 - Consensus
   - a recursive loop running HufflePuff 
     - an asynchronous byzantine consensus algorithm based on honeybadgerbft
+     - select checkpoint blocks and a deterministic set of fascilitators for the next round of consensus
     - after each round of consensus a new round begins
     - it is non blocking so transactions and validation can continue to happen
   
-  - it's a deterministic algorithm to select checkpoint blocks and fascilitators for the next round of consensus
-
   - consensus is met within each set of nodes at the same level
   - every node in each round sends their checkpoints blocks set to the fascilitators
   - fascilitators propose a set of checkpoint blocks, the set union from some threshold of nodes is taken 
