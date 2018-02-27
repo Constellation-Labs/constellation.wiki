@@ -57,4 +57,5 @@ Each service runs in parallel and is non blocking.
 - Do fascilitators broadcast checkpoint blocks to only parents or children also?
 - how does timing of transaction signing work if the receiver node is offline?
 - how does validation failure propagate to the reputation score? do multiple nodes have to validate?
+- can transactions differ for two related nodes between checkpoint blocks?
 
