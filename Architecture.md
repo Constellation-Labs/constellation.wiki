@@ -58,4 +58,5 @@ Each service runs in parallel and is non blocking.
 - how does timing of transaction signing work if the receiver node is offline?
 - how does validation failure propagate to the reputation score? do multiple nodes have to validate?
 - can transactions differ for two related nodes between checkpoint blocks?
+- on crash and restart, how do I recover state that has been missing since I have not been a part of consensus rounds for a long time? do I have to validate everything again?
 
