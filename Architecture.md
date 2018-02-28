@@ -15,26 +15,25 @@ Append only to the local trust chain and read only for validation.
 Each service runs in parallel and is non blocking.
 
 - Consensus
-  - a recursive loop running HufflePuff 
-    - an asynchronous byzantine consensus algorithm based on honeybadgerbft
-     - select checkpoint blocks and a deterministic set of fascilitators for the next round of consensus
-    - after each round of consensus a new round begins
-    - it is non blocking so transactions and validation can continue to happen
-  
-  - consensus is met within each set of nodes at the same level
-  - every node in each round sends their checkpoints blocks set to the fascilitators
-  - fascilitators propose a set of checkpoint blocks, the set union from some threshold of nodes is taken 
+  - each tier performs consensus within it's own cluster after every round another begins, forever
+  - each node in the tier uses the previous consensus block as input to determine the next consensus round's fascilitators. The first time it uses a seed from the genesis block. This function uses a combination of temporal page rank and REGRET to select a random sampling from the nodes in the cluster.
+  - Every node in the cluster submits a block proposal containing transactions to each of the fascilitators.
+  - The fascilitators use HufflePuff (based on honeybadger bft) to gain consensus amongst themselves.
+  - Once a fascilitator node has gained consensus on the union of the proposed transactions and their ordering, it submits this block of transactions each node in the cluster that was not a fascilitator. This uses gossiping for efficiency.
+  - Each non-fascilitator node waits to recieve a block from all of the fascilitators. It checks the validity of the block it receives.
+  - Each fascilitator node then sends a personal signiture of the block to each non fascilitator node.
+  - Once a non-fascilitator reaches a certain threshold of agreed upon blocks and valid signitures (it can check signitures because it knows the public keys of the fascilitators in this round) it can assume this block is valid and add it to it's own chain.
+  - It can then broadast this block up to its parent tier where the same consensus process will proceed but now on the Block[Block[Transaction]] vs the lower tiers Block[Transaction] or Transaction
+ 
+  - it is non blocking so transactions and validation can continue to happen
 
-  - fascilitator selection uses:
+  - Questions:
+      - when does the new consensus round kick off? After a nodes mempool reaches a threshold? What if it never fills? Timer also?
 
-    -  a combination of temporal page rank and REGRET
-
-  - broadcasts checkpoint blocks to parent
-  
 
 - Validation
 
-    - needs to validate the entire counter party chain?
+    - 
 
 - Transactions
 
@@ -48,17 +47,5 @@ Each service runs in parallel and is non blocking.
   - For parent node types it determines if nodes should be kicking out of the DHT?
   - Nodes leaving and joining different tiers and clusters depending on load and repuation.
   
-  
-### Questions:
-- Do we need to send the entire history for validation of a transaction since we are dealing with currency? The checo paper seemed to imply so (total fork detection).
-- What happens when there is a conflict? Does each node overwrite it's chain with the consensus block? What happens to pending transaction blocks?
-- Does routing always go through a parent? Are child cluster transactions always gossiped to parents?
-- Do fascilitators only agree on checkpoint blocks not transaction blocks?
-- Do fascilitators broadcast checkpoint blocks to only parents or children also?
-- how does timing of transaction signing work if the receiver node is offline?
-- how does validation failure propagate to the reputation score? do multiple nodes have to validate?
-- can transactions differ for two related nodes between checkpoint blocks?
-- on crash and restart, how do I recover state that has been missing since I have not been a part of consensus rounds for a long time? do I have to validate everything again?
-- what is the total lifecycle of a transaction? How does it interact with the tiers. How is this secure?
 
 
