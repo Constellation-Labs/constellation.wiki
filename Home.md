@@ -19,7 +19,7 @@ All consensus models imbue some measure of probability in their validation. Proo
 ## As a service?
 Each para-protocol must define some measure of utility, and the underlying platform is no different. $DAG, the underlying liquidity agent (token) of all para-protocols on Constellation, can be seen as a unit of the value of consensus for the entire ecosystem of para-protocols. We use Entropy, a topologically invariant metric, to define the underlying utility as the reduction of disorder in the underlying data structure. 
 ### Proof of Meme?
-Low Entropy => Highly viral. 
+Low Entropy => Highly viral. Valid edges become 'tips' (hashes used in the signing of new hashes, tips are leaf nodes in the overall Merkel DAG) and tips of low disorder or entropy spread faster. Tips that are the most referenced and have a relatively lower entropy will receive greater rewards.
 
 # Architecture
 ## DAG Architecture
