@@ -1,25 +1,25 @@
 # DAG projects
 
-## Iota
+##[Iota]()
 
-## Byteball
+##[Byteball]()
 
-## Hashgraph
+##[Hashgraph]()
 
 # Cross chain liquidity projects
 
-## Polkadot
+##[Polkadot]()
 
-## Cosmos
+##[Cosmos]()
 
-# Interledger
+## [Interledger]()
 
 # Reputation Based Consensus projects
 
-## Ripple
+## [Ripple](https://ripple.com/)
 
-## Skycoin
+## [Skycoin](https://www.skycoin.net/)
 
 # Cellular Automata models
 
-## NKN
+## [NKN](https://nkn.org/)
