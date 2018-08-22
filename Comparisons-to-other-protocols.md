@@ -18,7 +18,8 @@
 
 ## Ripple
 
-## NKN
-
 ## Skycoin
 
+# Cellular Automata models
+
+## NKN
