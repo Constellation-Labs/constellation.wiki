@@ -12,6 +12,8 @@ HoneyBadger ACS https://eprint.iacr.org/2016/199.pdf
 
 # Consensus/Reputation models
 
+https://eprint.iacr.org/2017/671.pdf
+
 # Scaling 
 
 # Fundamental primitives
