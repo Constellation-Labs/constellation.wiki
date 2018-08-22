@@ -30,6 +30,9 @@ Horizontally scalable consensus: [CHECKO](https://repository.tudelft.nl/islandor
 
 [Gather Apply Scatter](http://www.dcs.bbk.ac.uk/~dell/teaching/cc/paper/sigmod10/p135-malewicz.pdf)
 
+[Spark (MapReduce)](https://spark.apache.org/docs/latest/quick-start.html#basics)
+
+
 # Machine Learning 
 
 [Markov Chains](http://setosa.io/ev/markov-chains/)
