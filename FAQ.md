@@ -34,12 +34,12 @@ That being said I should touch on the fact that sheaf depth n requires sheaves o
 ### The carrier maps (formally defined as having some properties to work with), represent algorithms such as consensus are function of spaces of simplices (complexes and/or subsets of sets of simplices). And they basically filter legal configurations?
 - The idea is to implement a functor that acts like a state manager which accesses data used for validation. A similar analogy is a Future or an Option monad. We can also chain these together with recursion schemes
 
-## And it seems that one way to look at the space in which those simplices embed is as an Euclidean space with the axes labeled by the processes.
+### And it seems that one way to look at the space in which those simplices embed is as an Euclidean space with the axes labeled by the processes.
 - Could be, if we think of the fundamental data unit as a sheaf monoid that operates on data of a generic abelian group, we could form spaces out of a ring.
 
-## If the processes are colors, then there won't be an edge connecting one and the same color (as we're not interested in processes speaking with themselves).
+### If the processes are colors, then there won't be an edge connecting one and the same color (as we're not interested in processes speaking with themselves).
 - Processes are connected through type hierarchy of sheaves. Depth 3 ~=Sheaf[Sheaf1[Sheaf2]]
 
-## Manifolds here are simplices that are definable as boundary of another simplex?
+### Manifolds here are simplices that are definable as boundary of another simplex?
 - Yep, recursively. Covariance https://docs.scala-lang.org/tour/variances.html allows us to reduce all sheaves to one parent type (space).  Covariance and contravariance for types are analagous to the same (although reversed) notions in differential geometry.
 
