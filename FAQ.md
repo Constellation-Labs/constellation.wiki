@@ -11,3 +11,35 @@
 ### Is it similar to Holochain/Perlin where the main purpose of the network is to have cheaper and more network resources available on chain for dApp developers
 -  The end goal is very similar, but we are not enforcing a particular VM selection / compute pipeline, instead approaching this as an integrations problem.
 
+### So do we in the network have different clusters that do their reductions and the tl;dr is that their result can be worked as part of the input for other rounds? 
+-  Yep, exactly. Data is implicitly shared 'up' the hieararchy and 'down' the hieararchy. Data coming down becomes a 'tip' hash which is used to sign data at shallower depths.
+
+### Relation between Protocol and Actor and Node?
+- We actually just discussed this at length in an architecture mtg, we're debating dropping Akka for thread pools. I digress, but the main abstraction is a Cell class that's accesses state data and wraps execution, sort of like a Future.
+
+### How do different nodes/processes know they form a cluster? Do they agree on forming one (each agree on who's participating somehow) before evaluation starts?
+- Join/leave logic is still in flux, but nodes lower on the tier will need to reference tip hashes (sheaves from above) to find peers
+
+### What is the exact internal storage that each protocol (or Actor or Node) has? Is an actor = a process, and a process executes a protocol, which can be broken down into tasks? 
+- Replace Actor with the Cell class, thats the idea. As to the actual buffering/watching process we're debating Akka streams or a Scala execution context (read:threadpool)
+
+### How is this internal storage of the protocol participant separated from the whole ledger? How do those relate?.
+- In short, its sharded. But the process is more akin to "dynamic partitioning" of big data pipelines. Instead of sending data over the network, smaller subtasks are sent to the nodes that have the data and that node performs the calculation, then return the result. As opposed to sending or shuffling data across the network.
+That being said I should touch on the fact that sheaf depth n requires sheaves of depth n-1. That is to say that a node wishing to produce n depth sheaves needs to produce multiple n-1 sheaves as input data. Greater depths grant greater rewards. Cell processes cells both inside their node and over the network.
+
+## Combinatorial topology in Distributed Computing (Questions related to Maurice's Text)
+### a:I->O where I and O are in- and output sets, one instead takes I (resp. O) and constructs a simplex which holds elements of I on the vertices - but also some sort of computing participants in the alogirthm. They can talk with each other and this data ought to be captured by the edges of the vertices.
+- Correct
+
+### The carrier maps (formally defined as having some properties to work with), represent algorithms such as consensus are function of spaces of simplices (complexes and/or subsets of sets of simplices). And they basically filter legal configurations?
+- The idea is to implement a functor that acts like a state manager which accesses data used for validation. A similar analogy is a Future or an Option monad. We can also chain these together with recursion schemes
+
+## And it seems that one way to look at the space in which those simplices embed is as an Euclidean space with the axes labeled by the processes.
+- Could be, if we think of the fundamental data unit as a sheaf monoid that operates on data of a generic abelian group, we could form spaces out of a ring.
+
+## If the processes are colors, then there won't be an edge connecting one and the same color (as we're not interested in processes speaking with themselves).
+- Processes are connected through type hierarchy of sheaves. Depth 3 ~=Sheaf[Sheaf1[Sheaf2]]
+
+## Manifolds here are simplices that are definable as boundary of another simplex?
+- Yep, recursively. Covariance https://docs.scala-lang.org/tour/variances.html allows us to reduce all sheaves to one parent type (space).  Covariance and contravariance for types are analagous to the same (although reversed) notions in differential geometry.
+
