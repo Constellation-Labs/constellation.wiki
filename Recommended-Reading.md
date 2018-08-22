@@ -16,7 +16,7 @@ https://www.fantom.foundation/wp-content/uploads/2018/08/Fantom_WhitePaper_Engli
 
 Improvements on traditional byzantine fault tolerance [GURU](https://eprint.iacr.org/2017/671.pdf)
 
-# Scaling 
+# Scalable Consensus
 
 Horizontally scalable consensus: [CHECKO](https://repository.tudelft.nl/islandora/object/uuid:86b2d4d8-642e-4d0f-8fc7-d7a2e331e0e9)
 
@@ -26,4 +26,16 @@ Horizontally scalable consensus: [CHECKO](https://repository.tudelft.nl/islandor
 
 # Large Scale Data Processing
 
+[Pregel](http://www.dcs.bbk.ac.uk/~dell/teaching/cc/paper/sigmod10/p135-malewicz.pdf)
+
+[Gather Apply Scatter](http://www.dcs.bbk.ac.uk/~dell/teaching/cc/paper/sigmod10/p135-malewicz.pdf)
+
 # Machine Learning 
+
+[Markov Chains](http://setosa.io/ev/markov-chains/)
+
+[Markov Partitioning](https://pdfs.semanticscholar.org/eba6/01ba8ce7439497925352cd5630f46814e40e.pdf)
+
+[Graph Laplacians](https://csustan.csustan.edu/~tom/Clustering/GraphLaplacian-tutorial.pdf)
+
+[Hyperbolic Geometry](http://www.rh.gatech.edu/features/warped-reality)
