@@ -14,7 +14,7 @@
 
 # Interledger
 
-# Reputation based consensus projects
+# Reputation Based Consensus projects
 
 ## Ripple
 
