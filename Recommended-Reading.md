@@ -26,6 +26,8 @@ Slush/Avalanche consensus [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5
 
 [Distributed computing through Combinatorial Topology](https://the-eye.eu/public/Books/IT%20Various/ELSEVIER.DISTRIBUTED.COMPUTING.THROUGH.COMBINATORIAL.TOPOLGY.1ST.EDITION.2014.pdf)
 
+Topological Invariance [Relative Entropy](https://golem.ph.utexas.edu/category/2014/02/relative_entropy.html)
+
 # Large Scale Data Processing
 
 [Pregel](http://www.dcs.bbk.ac.uk/~dell/teaching/cc/paper/sigmod10/p135-malewicz.pdf)
