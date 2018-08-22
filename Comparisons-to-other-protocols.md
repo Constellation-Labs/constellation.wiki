@@ -1,18 +1,18 @@
 # DAG projects
 
-##[Iota]()
+## [Iota](https://www.iota.org/)
 
-##[Byteball]()
+## [Byteball](https://www.google.com/search?q=byteball&oq=byteball&aqs=chrome..69i57j0l5.1312j0j4&sourceid=chrome&ie=UTF-8)
 
-##[Hashgraph]()
+## [Hashgraph](https://www.hederahashgraph.com/)
 
 # Cross chain liquidity projects
 
-##[Polkadot]()
+## [Polkadot](https://polkadot.network/)
 
-##[Cosmos]()
+## [Cosmos](https://cosmos.network/)
 
-## [Interledger]()
+## [Interledger](https://interledger.org/)
 
 # Reputation Based Consensus projects
 
