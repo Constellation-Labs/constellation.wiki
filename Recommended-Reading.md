@@ -20,6 +20,8 @@ Improvements on traditional byzantine fault tolerance [GURU](https://eprint.iacr
 
 Horizontally scalable consensus: [CHECKO](https://repository.tudelft.nl/islandora/object/uuid:86b2d4d8-642e-4d0f-8fc7-d7a2e331e0e9)
 
+Slush/Avalanche consensus [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
+
 # Fundamental primitives
 
 [Distributed computing through Combinatorial Topology](https://the-eye.eu/public/Books/IT%20Various/ELSEVIER.DISTRIBUTED.COMPUTING.THROUGH.COMBINATORIAL.TOPOLGY.1ST.EDITION.2014.pdf)
