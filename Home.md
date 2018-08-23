@@ -27,6 +27,3 @@ Low Entropy => Highly viral. Valid edges become 'tips' (hashes used in the signi
 
 ## Node Architecture
 **[Constellation Node Architecture](https://github.com/Constellation-Labs/constellation/wiki/Architecture-Diagrams#constellation-node-architecture)**
-
-## Cellular Context
-**[Constellation Data Pipeline Architecture](https://github.com/Constellation-Labs/constellation/wiki/Architecture-Diagrams#constellation-data-pipeline-architecture)**
