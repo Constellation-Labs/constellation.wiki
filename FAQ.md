@@ -36,9 +36,6 @@ I'm not entirely sure about the hardcoded utility of the currency.
 
 -The utility, this is a similar question to why doesn't just someone fork bitcoin and take all their value? it boils down to network effects, if we encourage the most parachain adoption and integration, the network chains reinforce one another and provide the most secure form of consensus and best resource trading market. anyone who tries to overtake us would face similar problems to a BTC clone in terms of network effects. 
 
-## Is there a strong economic case against sending 1.9 billion DAG to a dead address?
-- I  don't think we should restrict a silly decision like dead addresses. there's a strong motivation for attempting to follow 'code as law' as closely as possible, and rely on service abstractions to handle the 'human related stuff'. i.e. if someone doesn't want to make a dumb mistake, create a service that allows verification or other mechanisms on top of it.
-
 ## Combinatorial topology in Distributed Computing (Questions related to Maurice's Text)
 ### a:I->O where I and O are in- and output sets, one instead takes I (resp. O) and constructs a simplex which holds elements of I on the vertices - but also some sort of computing participants in the alogirthm. They can talk with each other and this data ought to be captured by the edges of the vertices.
 - Correct
