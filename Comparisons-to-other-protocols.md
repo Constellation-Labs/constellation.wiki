@@ -1,25 +1,29 @@
-# DAG projects
+On this page we collect information on relevant related crypto project and outline distinguishing aspects.
 
-## [Iota](https://www.iota.org/)
+## :twisted_rightwards_arrows: DAG projects
 
-## [Byteball](https://www.google.com/search?q=byteball&oq=byteball&aqs=chrome..69i57j0l5.1312j0j4&sourceid=chrome&ie=UTF-8)
+### [Iota](https://www.iota.org/)
 
-## [Hashgraph](https://www.hederahashgraph.com/)
+(tbd: discussion on differentiating aspects)
 
-# Cross chain liquidity projects
+### [Byteball](https://www.google.com/search?q=byteball&oq=byteball&aqs=chrome..69i57j0l5.1312j0j4&sourceid=chrome&ie=UTF-8)
 
-## [Polkadot](https://polkadot.network/)
+### [Hashgraph](https://www.hederahashgraph.com/)
 
-## [Cosmos](https://cosmos.network/)
+## :currency_exchange: Cross chain liquidity projects
 
-## [Interledger](https://interledger.org/)
+### [Polkadot](https://polkadot.network/)
 
-# Reputation Based Consensus projects
+### [Cosmos](https://cosmos.network/)
 
-## [Ripple](https://ripple.com/)
+### [Interledger](https://interledger.org/)
 
-## [Skycoin](https://www.skycoin.net/)
+## :angel: Reputation Based Consensus projects
 
-# Cellular Automata models
+### [Ripple](https://ripple.com/)
 
-## [NKN](https://nkn.org/)
+### [Skycoin](https://www.skycoin.net/)
+
+## :space_invader: Cellular Automata models
+
+### [NKN](https://nkn.org/)
