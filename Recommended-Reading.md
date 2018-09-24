@@ -1,4 +1,4 @@
-# Whitepapers / Background Material / Similar projects
+### Whitepapers / Background Material / Similar projects
 
 https://nano.org/en/whitepaper
 
@@ -8,27 +8,27 @@ http://iotatoken.com/IOTA_Whitepaper.pdf
 
 https://cosmos.network/docs/introduction/cosmos-hub.html
 
-HoneyBadger ACS https://eprint.iacr.org/2016/199.pdf
+[HoneyBadger ACS](https://eprint.iacr.org/2016/199.pdf)
 
 https://www.fantom.foundation/wp-content/uploads/2018/08/Fantom_WhitePaper_English_Latest.pdf
 
-# Consensus/Reputation models
+### Consensus/Reputation models
 
 Improvements on traditional byzantine fault tolerance [GURU](https://eprint.iacr.org/2017/671.pdf)
 
-# Scalable Consensus
+### Scalable Consensus
 
 Horizontally scalable consensus: [CHECKO](https://repository.tudelft.nl/islandora/object/uuid:86b2d4d8-642e-4d0f-8fc7-d7a2e331e0e9)
 
 Slush/Avalanche consensus [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 
-# Fundamental primitives
+### Fundamental primitives
 
 [Distributed computing through Combinatorial Topology](https://the-eye.eu/public/Books/IT%20Various/ELSEVIER.DISTRIBUTED.COMPUTING.THROUGH.COMBINATORIAL.TOPOLGY.1ST.EDITION.2014.pdf)
 
 Topological Invariance [Relative Entropy](https://golem.ph.utexas.edu/category/2014/02/relative_entropy.html)
 
-# Large Scale Data Processing
+### Large Scale Data Processing
 
 [Pregel](http://www.dcs.bbk.ac.uk/~dell/teaching/cc/paper/sigmod10/p135-malewicz.pdf)
 
@@ -36,8 +36,7 @@ Topological Invariance [Relative Entropy](https://golem.ph.utexas.edu/category/2
 
 [Spark (MapReduce)](https://spark.apache.org/docs/latest/quick-start.html#basics)
 
-
-# Machine Learning 
+### Machine Learning 
 
 [Markov Chains](http://setosa.io/ev/markov-chains/)
 
