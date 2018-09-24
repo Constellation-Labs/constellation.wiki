@@ -1,10 +1,11 @@
-This **Wiki** motivates Constellation explaining how our approach to decentralized applications differs from others in the 
-[dApps space](https://en.wikipedia.org/wiki/Decentralized_application). 
+### About this Wiki
 
+The articles found here motivate Constellation by explaining how our approach to decentralized applications differs from others in the 
+[dApps space](https://en.wikipedia.org/wiki/Decentralized_application). 
 The pages you find on the sidebar on the right cover the following topics:
 
 * Discussion and comparison against other projects
-* Frequently Asked Questions (FAG)
+* Frequently Asked Questions (FAQ)
 * A recommended reading list
 
 To understand how we realize this vision in the 
