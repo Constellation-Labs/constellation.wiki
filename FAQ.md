@@ -1,4 +1,6 @@
-## Protocol Dynamics
+Here we very frequently asked questions.
+
+## :satellite: Protocol Dynamics
 ### Are there network resources given to the network from each node?
 - There are, but it's a restricted set of resources defined through a narrowly scoped type-safe interface (i.e. no arbitrary function serialization,) which deal with consensus oriented interactions, throughput is shared in a fashion similar to a torrent network, where we act like a tracker / bandwidth liquidity provider and the chains can configure their interactions with other chains, and for performance purposes prefer to transact with chains that offer them dependencies (i.e. a crypto-kitty chain is more likely to interact with the underlying service chains that power it and our network, but not necessarily a crypto-kitty competitor chain.)
 
@@ -36,13 +38,13 @@ That being said I should touch on the fact that sheaf depth n requires sheaves o
 ### Is an execution contexts an environment (and sub-graph of the whole) which contains some data that some node/process in it uses to compute?
 - Its just an encapsulation per data item (or multiple) for capturing info. i.e. imagine i get an edge that matches certain qualities but i don't know another edge that it can be linked to properly (i.e. there's no other piece of data locally that matches the criteria for edge formation,) we may need to put a watcher on that match and continue processing only when an appropriate secondary edge arrives at the node
 
-## Utility
+## :moneybag: Utility
 ### Is a (the?) utility of $DAG to gain something extra - beyond the standard use? E.g. throughput. We tangentially talked about this in our conversation that I edited for youtube, and I compared it to EOS, but you sort of didn't want that comparison. 
 I'm not entirely sure about the hard-coded utility of the currency.
 
 -The utility, this is a similar question to why doesn't just someone fork bitcoin and take all their value? it boils down to network effects, if we encourage the most parachain adoption and integration, the network chains reinforce one another and provide the most secure form of consensus and best resource trading market. anyone who tries to overtake us would face similar problems to a BTC clone in terms of network effects. 
 
-## Combinatorial topology in Distributed Computing (Questions related to Maurice's Text)
+## :closed_book: Combinatorial topology in Distributed Computing (Questions related to Maurice's Text)
 ### a:I->O where I and O are in- and output sets, one instead takes I (resp. O) and constructs a simplex which holds elements of I on the vertices - but also some sort of computing participants in the algorithm. They can talk with each other and this data ought to be captured by the edges of the vertices.
 - Correct
 
