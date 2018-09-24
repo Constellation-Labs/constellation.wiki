@@ -1,11 +1,11 @@
-**This Wiki** motivates Constellation explaining how our approach to decentralized applications differs from others in the 
+This **Wiki** motivates Constellation explaining how our approach to decentralized applications differs from others in the 
 [dApps space](https://en.wikipedia.org/wiki/Decentralized_application). 
-It covers:
+
+The pages you find on the sidebar on the right cover the following topics:
 
 * Discussion and comparison against other projects
 * Frequently Asked Questions (FAG)
 * A recommended reading list
-* (tbd)
 
 To understand how we realize this vision in the 
 [Scala](https://www.scala-lang.org/) 
@@ -18,29 +18,29 @@ For a resource list and tools to develope on the platform, check out the resourc
 
 * [/awesome-constellation](https://github.com/Constellation-Labs/awesome-constellation)
 
-## :milky_way: Constellation protocol
+### :milky_way: Constellation protocol
 The Constellation protocol is an application integration platform for tokenized API's. Constellation applies a Gather Apply Scatter paradigm, similar to popular graph processing libraries like Pregel, Dato(graphlab) or GraphX. Validation hierarchically clusters nodes into an increasingly optimal network topology for maximizing throughput.
 
-## :computer: Constellation Framework
+### :computer: Constellation Framework
 How to use Constellation?
 The Constellation Framework is an open source library for constructing tokenized applications. The codebase also already provides the API and SDK for Application integration.
 
 Constellation's primary abstraction is an executor process similar to RDD's in Spark or Topologies in Storm. Developers will import this object into their code and declare specific processes they wish their node to run.
 
-### Cellular Abstraction
+#### Cellular Abstraction
 A Cell is an object that encapsulates the computation necessary to sign and emit data. An analogous tool is a Future or Option Monad. A Constellation node is fundamentally an executor process managing a collection of Cell processes. Each Cell process is an instance of a protocol. Constellation allows for inheritance/nesting of protocols, this allows us to construct para(metric)-protocols, or protocols that can perform atomic swaps (cross chain liquidity). Recursive nesting of Cell processes allows Constellation to horizontally scale, or increase throughput as a function of the number of Cell processes.
 
-### Application integration (ACI)
+#### Application integration (ACI)
 Constellation manages the the integration of para-protocols similar to the notarization of a token (smart contract) on the Ethereum Blockchain. Nodes must submit the API of their para-protocol as well as the resource requirements and service level agreements. This data is used by other para-protocols which may decide to use a para-protocol for its own functionality. These para-protocols, which rely on others, must provide enough resources to earn those services. This analogous to the seed/leech metrics for most torrents. In order to define quantifiable metrics of utility for protocols, we need to normalize the data across them.
 
-## :ok_hand: Consensus
+### :ok_hand: Consensus
 All consensus models imbue some measure of probability in their validation. Proof of Work or Stake can be seen as first order approximations. Constellation's reputation based validation/delegate selection can be seen as higher order terms to a generic model of [Byzantine consensus](https://eprint.iacr.org/2017/671.pdf).
 
-### As a service?
+#### As a service?
 Each para-protocol must define some measure of utility, and the underlying platform is no different. $DAG, the underlying liquidity agent (token) of all para-protocols on Constellation, can be seen as a unit of the value of consensus for the entire ecosystem of para-protocols. We use Entropy, a topologically invariant metric, to define the underlying utility as the reduction of disorder in the underlying data structure. 
 
-### Proof of Meme?
+#### Proof of Meme?
 Low Entropy => Highly viral. Valid edges become 'tips' (hashes used in the signing of new hashes, tips are leaf nodes in the overall Merkel DAG) and tips of low disorder or entropy spread faster. Tips that are the most referenced and have a relatively lower entropy will receive greater rewards.
 
-### Data Normalization
+#### Data Normalization
 In order to perform consensus across multiple para-protocols, data needs to be normalized. Hyperbolic Normalization allows us to construct topologically invariant or cross-protocol metrics.
