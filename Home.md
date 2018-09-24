@@ -4,9 +4,9 @@ The articles found here motivate Constellation by explaining how our approach to
 [dApps space](https://en.wikipedia.org/wiki/Decentralized_application). 
 The pages you find on the sidebar on the right cover the following topics:
 
-* Discussion and comparison against other projects
-* Frequently Asked Questions (FAQ)
-* A recommended reading list
+* [Frequently Asked Questions (FAQ)](https://github.com/Constellation-Labs/constellation/wiki/FAQ)
+* [Discussion and comparison against other projects](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols)
+* [A recommended reading list](https://github.com/Constellation-Labs/constellation/wiki/Recommended-Reading)
 
 To understand how we realize this vision in the 
 [Scala](https://www.scala-lang.org/) 
