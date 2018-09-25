@@ -1,32 +1,33 @@
-### About this Wiki
+### :books: About this Wiki
 
-The articles found here motivate Constellation by explaining how our approach to decentralized applications differs from others in the 
+The articles found here motivate Constellation by explaining how our **approach to decentralization and decentralized applications** differs from others in the 
 [dApps space](https://en.wikipedia.org/wiki/Decentralized_application). 
 The pages you find on the sidebar on the right cover the following topics:
 
-* [Frequently Asked Questions (FAQ)](https://github.com/Constellation-Labs/constellation/wiki/FAQ)
-* [Discussion and comparison against other projects](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols)
-* [A recommended reading list](https://github.com/Constellation-Labs/constellation/wiki/Recommended-Reading)
+- [Frequently Asked Questions (FAQ)](https://github.com/Constellation-Labs/constellation/wiki/FAQ)
+- [Discussion and comparison against other projects](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols)
+- [A recommended reading list](https://github.com/Constellation-Labs/constellation/wiki/Recommended-Reading)
 
-To understand how we realize this vision in the 
+For a resource list and tools to **develop on the platform**, check out the resource list repository
+
+* [/awesome-constellation (resource list)](https://github.com/Constellation-Labs/awesome-constellation)
+
+On the other hand, to understand how we realize this vision in the 
 [Scala](https://www.scala-lang.org/) 
-reference implementation given by our
-[codebase](https://github.com/Constellation-Labs/constellation/tree/dev/src/main/scala/org/constellation), be sure to check out the docs:
+**reference implementation**
+[**codebase**](https://github.com/Constellation-Labs/constellation/tree/dev/src/main/scala/org/constellation), be sure to check out the docs:
 
-* [/constellation/dev/docs](https://github.com/Constellation-Labs/constellation/tree/dev/docs)
-
-For a resource list and tools to develope on the platform, check out the resource list repository
-
-* [/awesome-constellation](https://github.com/Constellation-Labs/awesome-constellation)
+* [/constellation/dev/docs (protocol code documentation)](https://github.com/Constellation-Labs/constellation/tree/dev/docs)
 
 ### :milky_way: Constellation protocol
-The Constellation protocol is an application integration platform for tokenized API's. Constellation applies a Gather Apply Scatter paradigm, similar to popular graph processing libraries like Pregel, Dato(graphlab) or GraphX. Validation hierarchically clusters nodes into an increasingly optimal network topology for maximizing throughput.
+Constellation is an application integration platform with a decentralized consensus protocol that can be used for tokenized API's. 
+
+We apply a Gather-Apply-Scatter paradigm, similar to popular graph processing libraries like Pregel, Dato (graphlab) or GraphX. Validation hierarchically clusters nodes into an increasingly optimal network topology for maximizing throughput.
 
 ### :computer: Constellation Framework
-How to use Constellation?
-The Constellation Framework is an open source library for constructing tokenized applications. The codebase also already provides the API and SDK for Application integration.
+The Constellation Framework is an open source library for building the dApps. The codebase also already provides the API and SDK for Application integration.
 
-Constellation's primary abstraction is an executor process similar to RDD's in Spark or Topologies in Storm. Developers will import this object into their code and declare specific processes they wish their node to run.
+Our primary abstraction is an executor process similar to RDD's in Spark or Topologies in Storm. Developers will import this object into their code and declare specific processes they wish their node to run.
 
 #### Cellular Abstraction
 A Cell is an object that encapsulates the computation necessary to sign and emit data. An analogous tool is a Future or Option Monad. A Constellation node is fundamentally an executor process managing a collection of Cell processes. Each Cell process is an instance of a protocol. Constellation allows for inheritance/nesting of protocols, this allows us to construct para(metric)-protocols, or protocols that can perform atomic swaps (cross chain liquidity). Recursive nesting of Cell processes allows Constellation to horizontally scale, or increase throughput as a function of the number of Cell processes.
