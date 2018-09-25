@@ -19,8 +19,13 @@ On the other hand, to understand how we realize this vision in the
 
 * [/constellation/dev/docs (protocol code documentation)](https://github.com/Constellation-Labs/constellation/tree/dev/docs)
 
+A gentle extension to the ideas presented on this front page is provided in the business whitepaper. A peek into the early conceptualization that motivated the project can found in the initial technical whitepaper
+
+* [/whitepaper_v1 (business, 2018)](https://github.com/Constellation-Labs/whitepaper_v1)
+* [/whitepaper (technical, 2017))](https://github.com/Constellation-Labs/whitepaper)
+
 ### :milky_way: Constellation protocol
-Constellation is an application integration platform with a decentralized consensus protocol that can be used for tokenized API's. 
+Constellation is an application integration platform with a decentralized consensus protocol that can, for example, be used for tokenized API's. 
 
 We apply a Gather-Apply-Scatter paradigm, similar to popular graph processing libraries like Pregel, Dato (graphlab) or GraphX. Validation hierarchically clusters nodes into an increasingly optimal network topology for maximizing throughput.
 
