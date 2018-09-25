@@ -1,0 +1,49 @@
+## Code style
+### Scala
+See
+- [scala style guide](https://docs.scala-lang.org/style/)
+- [scaladoc style guide](https://docs.scala-lang.org/style/scaladoc.html)
+
+## Pull requests (PRs)
+### Code review
+- Try to review PRs where your review is requested within a few days. This should be nearly-top-priority work.
+- If you don’t understand something then ask for an explanation. For the author: this explanation should ideally be added as a comment - you’re going to write it anyway, and future readers are likely to be just as confused as the reviewer.
+
+### Development process
+Please make pull requests (PRs) to the `dev` branch, which is routinely merged into `master`. 
+
+### Commiting a PR
+- PRs exist to be reviewed - design them with a reader in mind!
+- Write a helpful PR description that explains what’s in the PR and why, possibly will bullet points of different changes. Draws attention to anything of particular note, references related tickets etc.
+- Include the ticket name in the PR title where possible.
+- Submit PRs in a “finished” state. If you want to use a PR to let people review a WIP branch, make sure to label it obviously.
+- Keep PRs to a single topic. Instead of proposing the merge of a branch with very different sorts of changes to the code base, rather make separate PR's. If you find yourself making unrelated changes, pull those commits out into another PR and submit them separately (i.e. do not include them in the original PR). If you can’t remove unrelated changes from your PR (because you depend on them), then add a note that your PR depends on the other one and should not be merged before it. You can still put it up for review. Take especial care to manage changes that are likely to have many conflicts (like formatting or refactoring changes) in their own PRs.
+- Consider rebasing your PRs before submitting to structure them into a few logical commits that can be reviewed separately.
+- Ideally, every commit should pass tests and CI (continuous integration)
+- Use your judgment when requesting review
+- Almost all PRs should have a review, and ideally the reviewer should merge them. If they’re happy but haven’t merged, or you need to fix conflicts, then it’s fine to merge the PR yourself.
+- Documentation-only PRs can be merged without a review
+- In some cases very small PRs like trivial bug fixes can also be merged without a review
+- PRs with changes to code that another team member is currently working on should always request a review from the affected team member.
+- Comment if you want attention from someone (e.g. a re-review after changes). Github does not make it easy to signal this state otherwise, and people may not be notified if you just push commits.
+
+## Issues
+### GitHub Troubleshooting scheme
+```
+#### Current behavior
+- Are you using the latest available version? If not, first update and verify the problem still exists.
+- What is the problem?
+- Include a screenshot if it makes sense.
+
+#### Expected behavior
+- What should be happening?
+- Include a screenshot if it makes sense.
+
+#### How to reproduce
+- Please explain the steps to reproduce the problem. If you are having an issue with your machine or build tools, the issue belongs on another repository as that is outside of the scope of this project.
+
+#### Environment
+- Let us know in what environment you're running into the issue.
+- E.g. specify the OS: (Windows version/Linux distro/OSX version) 
+- Specify Tools and versions
+```
