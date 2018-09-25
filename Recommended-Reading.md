@@ -45,3 +45,13 @@ Topological Invariance [Relative Entropy](https://golem.ph.utexas.edu/category/2
 [Graph Laplacians](https://csustan.csustan.edu/~tom/Clustering/GraphLaplacian-tutorial.pdf)
 
 [Hyperbolic Geometry](http://www.rh.gatech.edu/features/warped-reality)
+
+### Documents by Constellation and the community
+
+#### Articles
+
+- [Blockchain cohomology - Meldman-Floch | arXiv](https://arxiv.org/abs/1805.07047v1) - On protocols in an algebraic topology framework
+
+#### Technical Whitepaper
+
+- [Technical whitepaper v0.1 | github repo](https://github.com/Constellation-Labs/Whitepaper) - Initial whitepaper (2017) v0.1 in various languages
