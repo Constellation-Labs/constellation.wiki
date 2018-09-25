@@ -8,6 +8,7 @@ The pages you find on the sidebar on the right cover the following topics:
 - [Frequently Asked Questions (FAQ)](https://github.com/Constellation-Labs/constellation/wiki/FAQ)
 - [Discussion and comparison against other projects](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols)
 - [A recommended reading list](https://github.com/Constellation-Labs/constellation/wiki/Recommended-Reading)
+- [Code contribution guidelines](https://github.com/Constellation-Labs/constellation/wiki/contribution-guidelines)
 
 ### Wait, there's more ...
 For a resource list and tools to **develop on the platform**, check out the resource list repository
