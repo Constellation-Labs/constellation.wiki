@@ -1,5 +1,11 @@
 On this page we collect information on relevant related crypto project and outline distinguishing aspects.
 
+*Note*: This is not for advertisement but for development information. Possible problems with the Constellation solution should be explained in the same fashion as problems with other protocols.
+
+A first comparison was provided in
+
+- [Scaling through the HyloChain Consensus Architecture | spec-rationality.com article](http://spec-rationality.com/constellation/)
+
 ## :twisted_rightwards_arrows: DAG projects
 
 ### [Iota](https://www.iota.org/)
