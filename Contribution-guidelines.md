@@ -1,8 +1,36 @@
 ## Code style
-### Scala
-See
+For Scala, just consider the basic official documents
 - [scala style guide](https://docs.scala-lang.org/style/)
 - [scaladoc style guide](https://docs.scala-lang.org/style/scaladoc.html)
+
+## Troubleshooting and issues
+Should you discover a bug, please open a ticket using the GitHub issue function. If you don't know the resolution, follow standard github reporting guidelines, stating your system, what you did and tried. See the scheme below for some pointers.
+
+If you run into issues during the installation and for general software support, best make a thread on the 
+[community portal **Orion**](https://orion.constellationlabs.io/accounts/login/?next=/) 
+or ask a quick question on the Constellation 
+[discord](https://discordapp.com/invite/KMSmXbV) 
+server. 
+
+### GitHub Issue scheme
+```
+#### Current behavior
+- Are you using the latest available version? If not, first update and verify the problem still exists.
+- What is the problem?
+- Include a screenshot if it makes sense.
+
+#### Expected behavior
+- What should be happening?
+- Include a screenshot if it makes sense.
+
+#### How to reproduce
+- Please explain the steps to reproduce the problem. If you are having an issue with your machine or build tools, the issue belongs on another repository as that is outside of the scope of this project.
+
+#### Environment
+- Let us know in what environment you're running into the issue.
+- E.g. specify the OS: (Windows version/Linux distro/OSX version) 
+- Specify Tools and versions
+```
 
 ## Pull requests (PRs)
 ### Code review
@@ -26,24 +54,3 @@ Please make pull requests (PRs) to the `dev` branch, which is routinely merged i
 - In some cases very small PRs like trivial bug fixes can also be merged without a review
 - PRs with changes to code that another team member is currently working on should always request a review from the affected team member.
 - Comment if you want attention from someone (e.g. a re-review after changes). Github does not make it easy to signal this state otherwise, and people may not be notified if you just push commits.
-
-## Issues
-### GitHub Troubleshooting scheme
-```
-#### Current behavior
-- Are you using the latest available version? If not, first update and verify the problem still exists.
-- What is the problem?
-- Include a screenshot if it makes sense.
-
-#### Expected behavior
-- What should be happening?
-- Include a screenshot if it makes sense.
-
-#### How to reproduce
-- Please explain the steps to reproduce the problem. If you are having an issue with your machine or build tools, the issue belongs on another repository as that is outside of the scope of this project.
-
-#### Environment
-- Let us know in what environment you're running into the issue.
-- E.g. specify the OS: (Windows version/Linux distro/OSX version) 
-- Specify Tools and versions
-```
