@@ -2,25 +2,25 @@ On this page we collect information on relevant related crypto project and outli
 
 A first comparison to other "crypto space projects" is provided in the online article
 [Scaling through the HyloChain Consensus Architecture](http://spec-rationality.com/constellation/). More information on *why* Constellation differs from various approaches discussed here can be found under
-[/docs/design-choices](https://github.com/Constellation-Labs/constellation/blob/dev/docs/design-choices.md).
+[**/docs/design-choices**](https://github.com/Constellation-Labs/constellation/blob/dev/docs/design-choices.md).
 
 **Note**: This is not for advertisement but for development information. Possible problems with the Constellation solution should be explained in the same fashion as problems with other protocols.
 
 ## :twisted_rightwards_arrows: DAG projects
 
-### [Iota](https://www.iota.org/)
+### [Iota (website)](https://www.iota.org/)
 
 (tbd: discussion on differentiating aspects)
 
-### [Byteball](https://www.google.com/search?q=byteball&oq=byteball&aqs=chrome..69i57j0l5.1312j0j4&sourceid=chrome&ie=UTF-8)
+### [Byteball (whitepaper)](https://www.google.com/search?q=byteball&oq=byteball&aqs=chrome..69i57j0l5.1312j0j4&sourceid=chrome&ie=UTF-8)
 
-### [Hashgraph](https://www.hederahashgraph.com/)
+### [Hashgraph (website)](https://www.hederahashgraph.com/)
 
 ## :fast_forward: Projects using a functional language approach
 
-From a practical perspective, functional languages are often advertised for lending themselves to less bug prone, clear and parallelize code. The first two of those aspects are generally desirable, and the later depends on the domain. And indeed, e.g. the MapReduce approach outlined on this page stems from the functional programming realm. 
+From a practical perspective, functional languages are often advertised for lending themselves to less bug prone, clear and parallelize code. The first two of those aspects are generally desirable, and the later depends on the domain. And indeed, e.g. the MapReduce approach referenced on the recommended-readings stems from the functional programming realm. 
 
-### [Cardano](https://github.com/input-output-hk/cardano-sl), [Cardano (website)](https://www.cardano.org/en/home/)
+### [Cardano](https://www.cardano.org/en/home/), [(github)](https://github.com/input-output-hk/cardano-sl)
 
 The core implementation of Cardano (see the "settlement layer" repo linked above) is written in Haskell, a purely functional language. Designed by academics in the later 80's to study a pure functional approach, lazy evaluation, algebraic data types, type inference and more (see 
 [this nice history outline](http://haskell.cs.yale.edu/wp-content/uploads/2011/02/history.pdf)), it has a steep learning curve. 
@@ -32,7 +32,7 @@ document folder themselves.
 
 Cardano is a blockchain project with a variant of proof of stake (PoS).
 
-### [RChain (github)](https://github.com/rchain/), [RChain (website)](https://www.rchain.coop/)
+### [RChain](https://www.rchain.coop/), [(github)](https://github.com/rchain/)
 
 RChain is another crypto project that works with Scala. 
 The project also develops a custom functional language ([Rholang](https://github.com/rchain/Rholang)) geared towards distributed computing. 
@@ -41,18 +41,18 @@ RChain is a blockchain project with a proof of stake (PoS).
 
 ## :currency_exchange: Cross chain liquidity projects
 
-### [Polkadot](https://polkadot.network/)
+### [Polkadot (website)](https://polkadot.network/)
 
-### [Cosmos](https://cosmos.network/)
+### [Cosmos (website)](https://cosmos.network/)
 
-### [Interledger](https://interledger.org/)
+### [Interledger (website)](https://interledger.org/)
 
 ## :angel: Reputation Based Consensus projects
 
-### [Ripple](https://ripple.com/)
+### [Ripple (website)](https://ripple.com/)
 
-### [Skycoin](https://www.skycoin.net/)
+### [Skycoin (website)](https://www.skycoin.net/)
 
 ## :space_invader: Cellular Automata models
 
-### [NKN](https://nkn.org/)
+### [NKN (website)](https://nkn.org/)
