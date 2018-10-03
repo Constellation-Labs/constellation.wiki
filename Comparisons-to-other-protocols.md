@@ -24,7 +24,10 @@ From a practical perspective, functional languages are often advertised for lend
 
 The core implementation of Cardano (see the "settlement layer" repo linked above) is written in Haskell, a purely functional language. Designed by academics in the later 80's to study a pure functional approach, lazy evaluation, algebraic data types, type inference and more (see 
 [this nice history outline](http://haskell.cs.yale.edu/wp-content/uploads/2011/02/history.pdf)), it has a steep learning curve. 
-Scala is a younger multi-paradigm language with features such as classes/traits and an elaborate type system as well. As it compiles on the Java virtual machine (JVM), with Java led by Oracle), it quickly gained a large user base and ties to convenient tools also for business-type programmers. 
+
+Scala is a younger multi-paradigm language with features such as classes/traits and an elaborate type system as well. As it compiles on the Java virtual machine (JVM), with Java led by Oracle), it quickly gained a large user base and ties to convenient tools also for business-type programmers. The para-protocol approach to dApps that's mentioned in the FAQ makes heavy use for the sub-typing system.
+
+Both of those functional languages are in continuous active development.
 
 Haskell also plans on integrating a particular virtual machine for dApps and the project develops a custom functional language (Plutos) to compile to it, among other languages. In fact, the researchers at Cardano maintain a small 
 [other-projects overview](https://github.com/input-output-hk/plutus/tree/master/docs/notes/RelatedWork)
