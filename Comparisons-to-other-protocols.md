@@ -24,21 +24,11 @@ A first comparison to other "crypto space projects" is provided in the online ar
 
 ### [Interledger](https://interledger.org/)
 
-## :angel: Reputation Based Consensus projects
-
-### [Ripple](https://ripple.com/)
-
-### [Skycoin](https://www.skycoin.net/)
-
-## :space_invader: Cellular Automata models
-
-### [NKN](https://nkn.org/)
-
 ## :fast_forward: Projects using a functional language approach
 
 From a practical perspective, functional languages are often advertised for lending themselves to less bug prone, clear and parallelize code. The first two of those aspects are generally desirable, and the later depends on the domain. And indeed, e.g. the MapReduce approach outlined on this page stems from the functional programming realm. 
 
-- [Cardano](https://github.com/input-output-hk/cardano-sl), [Cardano (website)](https://www.cardano.org/en/home/)
+## [Cardano](https://github.com/input-output-hk/cardano-sl), [Cardano (website)](https://www.cardano.org/en/home/)
 
 The core implementation of Cardano (see the "settlement layer" repo linked above) is written in Haskell, a purely functional language. Designed by academics in the later 80's to study a pure functional approach, lazy evaluation, algebraic data types, type inference and more (see 
 [this nice history outline](http://haskell.cs.yale.edu/wp-content/uploads/2011/02/history.pdf)), it has a steep learning curve. 
@@ -50,9 +40,19 @@ document folder themselves.
 
 Cardano is a blockchain project with a variant of proof of stake (PoS).
 
-- [RChain (github)](https://github.com/rchain/), [RChain (website)](https://www.rchain.coop/)
+## [RChain (github)](https://github.com/rchain/), [RChain (website)](https://www.rchain.coop/)
 
 RChain is another crypto project that works with Scala. 
 The project also develops a custom functional language ([Rholang](https://github.com/rchain/Rholang)) geared towards distributed computing. 
 
 RChain is a blockchain project with a proof of stake (PoS).
+
+## :angel: Reputation Based Consensus projects
+
+### [Ripple](https://ripple.com/)
+
+### [Skycoin](https://www.skycoin.net/)
+
+## :space_invader: Cellular Automata models
+
+### [NKN](https://nkn.org/)
