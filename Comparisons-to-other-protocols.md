@@ -16,14 +16,6 @@ A first comparison to other "crypto space projects" is provided in the online ar
 
 ### [Hashgraph](https://www.hederahashgraph.com/)
 
-## :currency_exchange: Cross chain liquidity projects
-
-### [Polkadot](https://polkadot.network/)
-
-### [Cosmos](https://cosmos.network/)
-
-### [Interledger](https://interledger.org/)
-
 ## :fast_forward: Projects using a functional language approach
 
 From a practical perspective, functional languages are often advertised for lending themselves to less bug prone, clear and parallelize code. The first two of those aspects are generally desirable, and the later depends on the domain. And indeed, e.g. the MapReduce approach outlined on this page stems from the functional programming realm. 
@@ -46,6 +38,14 @@ RChain is another crypto project that works with Scala.
 The project also develops a custom functional language ([Rholang](https://github.com/rchain/Rholang)) geared towards distributed computing. 
 
 RChain is a blockchain project with a proof of stake (PoS).
+
+## :currency_exchange: Cross chain liquidity projects
+
+### [Polkadot](https://polkadot.network/)
+
+### [Cosmos](https://cosmos.network/)
+
+### [Interledger](https://interledger.org/)
 
 ## :angel: Reputation Based Consensus projects
 
