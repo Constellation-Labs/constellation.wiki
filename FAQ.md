@@ -1,4 +1,4 @@
-Here we very frequently asked questions.
+Here we list very frequently asked questions.
 
 ### :satellite: Protocol Dynamics
 #### Are there network resources given to the network from each node?
