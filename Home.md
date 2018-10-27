@@ -22,10 +22,12 @@ On the other hand, to understand how we realize this vision in the
 
 * [/constellation/dev/docs (protocol code documentation)](https://github.com/Constellation-Labs/constellation/tree/dev/docs)
 
-A gentle extension to the ideas presented on this front page is provided in the business whitepaper. A peek into the early conceptualization that motivated the project can found in the initial technical whitepaper
+A gentle extension to the ideas presented on this front page is provided in the business whitepaper. 
+Note that this paper also contains some more technical talking point. 
+A peek into the early conceptualization that guided the project can found in the initial technical whitepaper. Here, note that since its publication, the current code base has seen extensive re-conceptualization of the data structures.
 
-* [/whitepaper_v1 (business, 2018)](https://github.com/Constellation-Labs/whitepaper_v1)
-* [/whitepaper (technical, 2017))](https://github.com/Constellation-Labs/whitepaper)
+* [/whitepaper-business (2018)](https://github.com/Constellation-Labs/whitepaper_v1)
+* [/whitepaper-technical (2017))](https://github.com/Constellation-Labs/whitepaper)
 
 ## :milky_way: Constellation protocol
 Constellation is an application integration platform with a decentralized consensus protocol that can, for example, be used for tokenized API's. 
