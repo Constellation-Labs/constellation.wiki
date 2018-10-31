@@ -8,9 +8,15 @@ A first comparison to other "crypto space projects" is provided in the online ar
 
 ## :twisted_rightwards_arrows: DAG projects
 
+(tbd: discussion on differentiating aspects)
+
+### [holochain (website)](https://holochain.org/)
+
+The [holochain FAQ (github)](https://github.com/Holochain/holochain-proto/wiki/FAQ) is a resource that will answer many questions one may have about Constellation as well.
+
 ### [Iota (website)](https://www.iota.org/)
 
-(tbd: discussion on differentiating aspects)
+Iota is an early DAG protocol for - as the name suggests - internet-of-things applications. It implements an interesting tip-selection scheme and relies on proof-of-work (PoW) to validate two nodes in the "tangle" graph data structure at at time. As opposed to that project, Constellation is from ground up designed with a gossip protocol and general dApp integration in mind. 
 
 ### [Byteball (whitepaper)](https://www.google.com/search?q=byteball&oq=byteball&aqs=chrome..69i57j0l5.1312j0j4&sourceid=chrome&ie=UTF-8)
 
