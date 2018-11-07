@@ -38,7 +38,10 @@ That being said I should touch on the fact that sheaf depth n requires sheaves o
 #### Is an execution contexts an environment (and sub-graph of the whole) which contains some data that some node/process in it uses to compute?
 - Its just an encapsulation per data item (or multiple) for capturing info. i.e. imagine i get an edge that matches certain qualities but i don't know another edge that it can be linked to properly (i.e. there's no other piece of data locally that matches the criteria for edge formation,) we may need to put a watcher on that match and continue processing only when an appropriate secondary edge arrives at the node
 
-### :moneybag: Utility
+### :moneybag: Tokenomics
+See [blog/tokenomics-update](https://constellationlabs.io/blog/index.php/tokenomics-update/).
+
+### :money_with_wings: Utility
 #### Is a (the?) utility of $DAG to gain something extra - beyond the standard use? E.g. throughput. We tangentially talked about this in our conversation that I edited for youtube, and I compared it to EOS, but you sort of didn't want that comparison. 
 I'm not entirely sure about the hard-coded utility of the currency.
 
