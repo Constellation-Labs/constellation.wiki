@@ -16,14 +16,15 @@ Both of those discuss IOTA as the primary example.
 
 ### [Iota (website)](https://www.iota.org/)
 
-Iota is an early DAG protocol for - as the name suggests - internet-of-things applications. It implements an interesting tip-selection scheme and relies on proof-of-work (PoW) to validate two nodes in the "tangle" graph data structure at at time. As opposed to that project, Constellation is from ground up designed with a gossip protocol and general dApp integration in mind. 
+Iota is an early DAG protocol for - as the name suggests - internet-of-things applications. It implements an interesting tip-selection scheme and relies on proof-of-work (PoW) to validate two nodes in the "tangle" graph data structure at at time. As opposed to that project, Constellation is from ground up designed with a gossip protocol and general dApp integration in mind. [Here is an article](http://elm.nyc/research-1/2018/2/15/iota-tangle-eli5) breaking down the "tangle" DAG data structure.
 
-### [Fantom (website)](https://fantom.foundation/)
+### [Fantom (website)](https://fantom.foundation/), [Fantom (github)](https://github.com/Fantom-foundation/), [Protocol (andrecronje github)](https://github.com/andrecronje/lachesis)
 
 Fantom is a also a scalable gossip protocol improving over Byzantine Fault Tolerant consensus, mostly led by Asian devs. Unlike the more agnostic approach to dApps by Constellation, Fantom implements a register based variant of the Ethereum VM.
 As a remark, they provide a small comparion over various DAG protocols 
 [here in a paper](https://github.com/Fantom-foundation/fantom-lachesis/blob/master/FANTOM_Paper.pdf)
-on their github
+on their github. 
+See also this interview on [DAG protocols (Ivan on Tech)](https://youtu.be/DT5SZAO8jlU) with a team member.
 
 ### [holochain (website)](https://holochain.org/)
 
