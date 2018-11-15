@@ -1,10 +1,17 @@
 On this page we collect information on relevant related crypto project and outline distinguishing aspects. 
 
-A first comparison to other "crypto space projects" is provided in the online article
-[Scaling through the HyloChain Consensus Architecture](http://spec-rationality.com/constellation/). More information on *why* Constellation differs from various approaches discussed here can be found under
+**Note to contributors:** This is not for advertisement but for development information. Possible problems with the Constellation solution should be explained in the same fashion as problems with other protocols.
+
+## :writing_hand: Articles
+
+The medium article [How Constellation is different than Blockchain](https://medium.com/constellationlabs/how-constellation-is-different-than-blockchain-ed0415ee243b) discusses commonly used terms and thereby works out what differentiates the approach from most "crypto space projects". 
+A first side-by-side comparison to various such projects is then provided in the online article
+[Scaling through the HyloChain Consensus Architecture](http://spec-rationality.com/constellation/). 
+
+## :dog2: Docs
+More information on *why* Constellation differs from various approaches discussed here can be found in the [/docs](https://github.com/Constellation-Labs/constellation/tree/dev/docs) and in particular under
 [**/docs/design-choices**](https://github.com/Constellation-Labs/constellation/blob/dev/docs/design-choices.md).
 
-**Note**: This is not for advertisement but for development information. Possible problems with the Constellation solution should be explained in the same fashion as problems with other protocols.
 
 ## :twisted_rightwards_arrows: DAG projects
 
