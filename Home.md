@@ -5,6 +5,7 @@ The articles found here motivate Constellation by explaining how our **approach 
 The pages you find on the sidebar on the right cover the following topics:
 
 ### Table of contents
+- [Constellation Glossary](https://github.com/Constellation-Labs/constellation/wiki/Constellation-Glossary)
 - [Discussion and comparison against other projects](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols)
 - [A recommended reading list](https://github.com/Constellation-Labs/constellation/wiki/Recommended-Reading)
 - [Frequently Asked Questions (FAQ)](https://github.com/Constellation-Labs/constellation/wiki/FAQ)
@@ -24,7 +25,9 @@ On the other hand, to understand how we realize this vision in the
 
 A gentle extension to the ideas presented on this front page is provided in the business whitepaper. 
 Note that this paper also contains some more technical talking point. 
-A peek into the early conceptualization that guided the project can found in the initial technical whitepaper. Here, note that since its publication, the current code base has seen extensive re-conceptualization of the data structures.
+A peek into the early conceptualization that guided the project can found in the initial technical whitepaper. 
 
 * [/whitepaper-business (2018)](https://github.com/Constellation-Labs/whitepaper_v1)
 * [/whitepaper-technical (2017))](https://github.com/Constellation-Labs/whitepaper)
+
+Here, note that since its publication, the current code base has seen extensive re-conceptualization of the data structures.
