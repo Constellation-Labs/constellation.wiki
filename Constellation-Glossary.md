@@ -1,3 +1,5 @@
+If you're familiar with blockchain protocols and other DAG projects in the crypto-currency space, then the [Comparisons page](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols) will ease understanding of many notions commonly used in the Constellation project.
+
 ## :milky_way: Constellation protocol
 Constellation is an application integration platform with a decentralized consensus protocol that can, for example, be used for tokenized API's. 
 
