@@ -5,7 +5,7 @@ The pages you find on the sidebar on the right cover the following topics:
 
 ### Table of contents
 - [Constellation Glossary](https://github.com/Constellation-Labs/constellation/wiki/Constellation-Glossary) - Explanations of terms and keywords as they apply to our project.
-- [Roadmap] - Product and company goals in the coming year.
+- [Roadmap](https://github.com/Constellation-Labs/constellation/wiki/Roadmap) - Product and company goals in the coming year.
 - [Discussion and comparison against other projects](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols) - If you're familiar with blockchain protocols and other DAG projects in the crypto-currency space, then this page will ease understanding of many notions commonly used in the Constellation project.
 - [Recommended reading](https://github.com/Constellation-Labs/constellation/wiki/Recommended-Reading) - A list of papers and books explaining our fundamentals.
 - [FAQ](https://github.com/Constellation-Labs/constellation/wiki/FAQ) - Frequently Asked Questions extending on the explanations in the glossary.
