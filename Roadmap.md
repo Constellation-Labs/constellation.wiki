@@ -1,4 +1,4 @@
-Below you find our roamap in broad strokes. For more our official media outlets, see the [resource section](https://github.com/Constellation-Labs/awesome-constellation#about-constellation).
+Below you find our next years planning in broad strokes. For more, on our official media outlets, see the [resource section](https://github.com/Constellation-Labs/awesome-constellation#about-constellation).
 
 ---
 
