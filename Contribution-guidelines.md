@@ -64,3 +64,7 @@ And now for some pointers:
 - In some cases very small PRs like trivial bug fixes can also be merged without a review
 - PRs with changes to code that another team member is currently working on should always request a review from the affected team member.
 - Comment if you want attention from someone (e.g. a re-review after changes). Github does not make it easy to signal this state otherwise, and people may not be notified if you just push commits.
+
+Here's a general text on recommendations: 
+
+- [github blog on PR's](https://blog.github.com/2015-01-21-how-to-write-the-perfect-pull-request/). 
