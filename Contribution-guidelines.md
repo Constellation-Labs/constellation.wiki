@@ -4,15 +4,13 @@ For Scala, just consider the basic official documents
 - [scaladoc style guide](https://docs.scala-lang.org/style/scaladoc.html)
 
 ## Troubleshooting and issues
-Should you discover a bug, please open a ticket using the GitHub issue function. If you don't know the resolution, follow standard github reporting guidelines, stating your system, what you did and tried. See the scheme below for some pointers.
+Should you discover a bug, please open a ticket using the GitHub issue function. If you don't know the resolution, follow standard GitHub reporting guidelines, stating your system, what you did and tried. See the scheme below for some pointers. Here are two templates:
 
-If you run into issues during the installation and for general software support, best make a thread on the 
-[community portal **Orion**](https://orion.constellationlabs.io/accounts/login/?next=/) 
-or ask a quick question on the Constellation 
-[discord](https://discordapp.com/invite/KMSmXbV) 
-server. 
+- [Bug Report](https://github.com/nos/client/blob/develop/.github/ISSUE_TEMPLATE.md)
+- [Feature Request](https://github.com/nos/client/blob/develop/.github/ISSUE_TEMPLATE/feature_request.md)
 
-### GitHub Issue scheme
+And here's yet another template:
+
 ```
 #### Current behavior
 - Are you using the latest available version? If not, first update and verify the problem still exists.
@@ -32,6 +30,12 @@ server.
 - Specify Tools and versions
 ```
 
+If you run into issues during the installation and for general software support, best make a thread on the 
+[community portal **Orion**](https://orion.constellationlabs.io/accounts/login/?next=/) 
+or ask a quick question on the Constellation 
+[discord](https://discordapp.com/invite/KMSmXbV) 
+server. 
+
 ## Pull requests (PRs)
 ### Code review
 - Try to review PRs where your review is requested within a few days. This should be nearly-top-priority work.
@@ -41,6 +45,12 @@ server.
 Please make pull requests (PRs) to the `dev` branch, which is routinely merged into `master`. 
 
 ### Commiting a PR
+Here's a template:
+
+- [Pull requests](https://github.com/nos/client/blob/develop/.github/PULL_REQUEST_TEMPLATE.md)
+
+And now for some pointers:
+
 - PRs exist to be reviewed - design them with a reader in mind!
 - Write a helpful PR description that explains what’s in the PR and why, possibly will bullet points of different changes. Draws attention to anything of particular note, references related tickets etc.
 - Include the ticket name in the PR title where possible.
