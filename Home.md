@@ -29,6 +29,6 @@ Note that this paper also contains some more technical talking point.
 A peek into the early conceptualization that guided the project can found in the initial technical whitepaper:
 
 * [whitepaper-business repo (2018)](https://github.com/Constellation-Labs/whitepaper_v1)
-* [whitepaper-technical repo (2017))](https://github.com/Constellation-Labs/whitepaper)
+* [whitepaper-technical repo (2017)](https://github.com/Constellation-Labs/whitepaper)
 
 Here, note that since its publication, the current code base has seen extensive re-conceptualization of the data structures.
