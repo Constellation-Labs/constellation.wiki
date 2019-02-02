@@ -84,7 +84,7 @@ Here's a bloated example:
   * @return : An improvement over xg.
   * @note : The value xg should be positive and smaller than x2.
   * @example : improvedSqrtGuess(4, 2.3) // evaluates to 2.0196...
-  * @see : [[https://en.wikipedia.org/wiki/Newton%27s_method wikipedia/Newtons_method]]
+  * @see : [[https://en.wikipedia.org/wiki/Newton%27s_method Newtons_method]]
   * @todo : Remove all unnecessary comments from the body of the function
   */
 def improvedSqrtGuess(x2 : Double, xg : Double): Double = { 
@@ -94,7 +94,11 @@ def improvedSqrtGuess(x2 : Double, xg : Double): Double = {
 ```
 resp. a minimal one:
 ```scala
-/** Improves a guess for a square root computation. */
-def improvedSqrtGuess(x2 : Double, ...
+/** Retruns the improved guess for a square root computation. */
+def improvedSqrtGuess(x2 : Double, xg : Double): Double = { 
+  val xc = x2 / xg // The multiplicative complement of the guess.
+  (xg + xc) / 2
 }
 ```
+
+One may generate a html page via `sbt doc` or just `doc` in the intelliJ sbt console. This file is then generated under `constellation/target/scala-x.xx/api/index.html`. 
