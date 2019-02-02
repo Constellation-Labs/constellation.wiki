@@ -1,7 +1,37 @@
 ## Code style
-For Scala, just consider the basic official documents
-- [scala style guide](https://docs.scala-lang.org/style/)
-- [scaladoc style guide](https://docs.scala-lang.org/style/scaladoc.html)
+For functions, method and traits, we suggest IntelliJ standard docstring everywhere and or generally follow the Scala standards. See
+- [Scaladoc style guide](https://docs.scala-lang.org/style/scaladoc.html)
+- [Scala style guide](https://docs.scala-lang.org/style/)
+- [Scala auto-formatting tool](https://scalameta.org/scalafmt/)
+
+Here's a bloated example:
+```scala
+/** Improves a guess for a square root computation.
+  * 
+  * Provided a value interpreted as the square of a value x and a guess 
+  * for x, improve the guess using the Babylonian method. To that end, 
+  * compute the multiplicative complement of the guess and return the 
+  * mean. Iterating this function on xg will give a value converging towards 
+  * the real square root.
+  * @param x2 : Value we seek the square root x of.
+  * @param xg : Initial guess for x.
+  * @return : An improvement over xg.
+  * @note : The value xg should be positive and smaller than x2.
+  * @example : improvedSqrtGuess(4, 2.3) // evaluates to 2.0196...
+  * @see : [[https://en.wikipedia.org/wiki/Newton%27s_method wikipedia/Newtons_method]]
+  * @todo : Remove all unnecessary comments from the body of the function
+  */
+def improvedSqrtGuess(x2 : Double, xg : Double): Double = { 
+  val xc = x2 / xg // The multiplicative complement of the guess.
+  (xg + xc) / 2
+}
+```
+resp. a minimal one:
+```scala
+/** Improves a guess for a square root computation. */
+def improvedSqrtGuess(x2 : Double, ...
+}
+```
 
 ## Troubleshooting and issues
 Should you discover a bug, please open a ticket using the GitHub issue function. If you don't know the resolution, follow standard GitHub reporting guidelines, stating your system, what you did and tried. See the scheme below for some pointers. Here are two templates:
