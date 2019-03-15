@@ -36,10 +36,8 @@ server.
 - Try to review PRs where your review is requested within a few days. This should be nearly-top-priority work.
 - If you don’t understand something then ask for an explanation. For the author: this explanation should ideally be added as a comment - you’re going to write it anyway, and future readers are likely to be just as confused as the reviewer.
 
-### Development process
-Please make pull requests (PRs) to the `dev` branch, which is routinely merged into `master`. 
-
 ### Commiting a PR
+Please make pull requests (PRs) to the `dev` branch, which is routinely merged into `master`. 
 Here's a template:
 
 - [Pull requests](https://github.com/nos/client/blob/develop/.github/PULL_REQUEST_TEMPLATE.md)
@@ -62,7 +60,8 @@ And now for some pointers:
 
 Here's a general text on recommendations: 
 
-- [github blog on PR's](https://blog.github.com/2015-01-21-how-to-write-the-perfect-pull-request/). 
+- [GitHub blog on PR's](https://blog.github.com/2015-01-21-how-to-write-the-perfect-pull-request/). 
+- [On commit messages](https://chris.beams.io/posts/git-commit/)
 
 ## Code style
 For functions, method and traits, we suggest IntelliJ standard docstring everywhere and or generally follow the Scala standards. See
