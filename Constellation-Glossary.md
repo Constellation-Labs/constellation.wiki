@@ -1,11 +1,12 @@
-Here we cover some major terms and concept you encounter when learning about the project.
-
-See also: [Home](https://github.com/Constellation-Labs/constellation/wiki/) > [Comparisons-to-other-protocols](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols) and [Roadmap](https://github.com/Constellation-Labs/constellation/wiki/Roadmap)
+Here we cover some major terms and concept you encounter when learning about the project. 
 
 ## :milky_way: Constellation protocol
 Constellation is an application integration platform with a decentralized consensus protocol that can, for example, be used for tokenized API's. 
 
 We apply a Gather-Apply-Scatter paradigm, similar to popular graph processing libraries like Pregel, Dato (graphlab) or GraphX. Validation hierarchically clusters nodes into an increasingly optimal network topology for maximizing throughput.
+
+See also 
+[Comparisons-to-other-protocols](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols).
 
 ## :computer: Constellation Framework
 The Constellation Framework is an open source library for building the dApps. The codebase also already provides the API and SDK for Application integration.
@@ -29,3 +30,8 @@ Or Proof-of-Meme. Low Entropy => Highly viral. Valid edges become 'tips' (hashes
 
 ### Data Normalization
 In order to perform consensus across multiple para-protocols, data needs to be normalized. Hyperbolic Normalization allows us to construct topologically invariant or cross-protocol metrics.
+
+----
+
+Back to 
+[wiki/Home](https://github.com/Constellation-Labs/constellation/wiki/).
