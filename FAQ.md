@@ -6,13 +6,6 @@ See [the-dag-token on the resource list](https://github.com/Constellation-Labs/a
 ### :car: Roadmap
 See the [Roadmap](https://github.com/Constellation-Labs/constellation/wiki/Roadmap).
 
-### :money_with_wings: Utility
-See also the [Constellation economic model paper](https://github.com/Constellation-Labs/economic-model).
-
-#### Is the utility of $DAG to gain something extra - beyond the standard use?
-
--The utility, this is a similar question to why doesn't just someone fork bitcoin and take all their value? It boils down to network effects, if we encourage the most parachain adoption and integration, the network chains reinforce one another and provide the most secure form of consensus and best resource trading market. anyone who tries to overtake us would face similar problems to a BTC clone in terms of network effects. 
-
 ### :satellite: Protocol Dynamics
 
 See also 
@@ -54,6 +47,13 @@ That being said I should touch on the fact that sheaf depth n requires sheaves o
 
 #### Is an execution contexts an environment (and sub-graph of the whole) which contains some data that some node/process in it uses to compute?
 - Its just an encapsulation per data item (or multiple) for capturing info. i.e. imagine i get an edge that matches certain qualities but i don't know another edge that it can be linked to properly (i.e. there's no other piece of data locally that matches the criteria for edge formation,) we may need to put a watcher on that match and continue processing only when an appropriate secondary edge arrives at the node.
+
+### :money_with_wings: Utility
+See also the [Constellation economic model paper](https://github.com/Constellation-Labs/economic-model).
+
+#### Is the utility of $DAG to gain something extra - beyond the standard use?
+
+- The utility - this is a similar question to why doesn't just someone fork Bitcoin and take all their value? It boils down to network effects, if we encourage the most parachain adoption and integration, the network chains reinforce one another and provide the most secure form of consensus and best resource trading market. anyone who tries to overtake us would face similar problems to a BTC clone in terms of network effects. 
 
 ### :closed_book: Combinatorial topology in Distributed Computing (Questions related to Maurice's Text)
 #### a:I->O where I and O are in- and output sets, one instead takes I (resp. O) and constructs a simplex which holds elements of I on the vertices - but also some sort of computing participants in the algorithm. They can talk with each other and this data ought to be captured by the edges of the vertices.
