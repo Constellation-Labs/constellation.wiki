@@ -1,5 +1,7 @@
 Here we cover some major terms and concept you encounter when learning about the project.
 
+See also: [Home](https://github.com/Constellation-Labs/constellation/wiki/) > [Comparisons-to-other-protocols](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols) and [Roadmap](https://github.com/Constellation-Labs/constellation/wiki/Roadmap)
+
 ## :milky_way: Constellation protocol
 Constellation is an application integration platform with a decentralized consensus protocol that can, for example, be used for tokenized API's. 
 
