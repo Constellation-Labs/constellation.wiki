@@ -1,6 +1,23 @@
-Here we list very frequently asked questions.
+Here we list frequently asked questions.
+
+### :moneybag: Tokenomics
+See [the-dag-token on the resource list](https://github.com/Constellation-Labs/awesome-constellation#the-dag-token) as well as [blog/tokenomics-update](https://constellationlabs.io/blog/index.php/tokenomics-update/).
+
+### :car: Roadmap
+See the [Roadmap](https://github.com/Constellation-Labs/constellation/wiki/Roadmap).
+
+### :money_with_wings: Utility
+See also the [Constellation economic model paper](https://github.com/Constellation-Labs/economic-model).
+
+#### Is the utility of $DAG to gain something extra - beyond the standard use?
+
+-The utility, this is a similar question to why doesn't just someone fork bitcoin and take all their value? It boils down to network effects, if we encourage the most parachain adoption and integration, the network chains reinforce one another and provide the most secure form of consensus and best resource trading market. anyone who tries to overtake us would face similar problems to a BTC clone in terms of network effects. 
 
 ### :satellite: Protocol Dynamics
+
+See also 
+[Comparisons-to-other-protocols](https://github.com/Constellation-Labs/constellation/wiki/Comparisons-to-other-protocols).
+
 #### Are there network resources given to the network from each node?
 - There are, but it's a restricted set of resources defined through a narrowly scoped type-safe interface (i.e. no arbitrary function serialization,) which deal with consensus oriented interactions, throughput is shared in a fashion similar to a torrent network, where we act like a tracker / bandwidth liquidity provider and the chains can configure their interactions with other chains, and for performance purposes prefer to transact with chains that offer them dependencies (i.e. a crypto-kitty chain is more likely to interact with the underlying service chains that power it and our network, but not necessarily a crypto-kitty competitor chain.)
 
@@ -36,16 +53,7 @@ That being said I should touch on the fact that sheaf depth n requires sheaves o
 - No, 'graph surfaces' need to be built off the primitive edges. we may need to add more data types but the edges themselves are signed. so surfaces can be built off of the underlying edge data and used for understanding the current embedding -> leads to new edge formation by choosing most optimal linkage points.  -- what i mean by 'tip surface' is the collection of hashes (representing other previous edges) that can be linked to. this is equivalent to a parallelization of the parent hash in a BTC block. essentially imagine that we might have a parameterizable quantity representing the number of active tips somewhere in the range of a few thousand. from those, additional data is attached. this can easily be visualized as a surface 'growing' upwards as new linkages are created.
 
 #### Is an execution contexts an environment (and sub-graph of the whole) which contains some data that some node/process in it uses to compute?
-- Its just an encapsulation per data item (or multiple) for capturing info. i.e. imagine i get an edge that matches certain qualities but i don't know another edge that it can be linked to properly (i.e. there's no other piece of data locally that matches the criteria for edge formation,) we may need to put a watcher on that match and continue processing only when an appropriate secondary edge arrives at the node
-
-### :moneybag: Tokenomics
-See [blog/tokenomics-update](https://constellationlabs.io/blog/index.php/tokenomics-update/).
-
-### :money_with_wings: Utility
-#### Is a (the?) utility of $DAG to gain something extra - beyond the standard use? E.g. throughput. We tangentially talked about this in our conversation that I edited for youtube, and I compared it to EOS, but you sort of didn't want that comparison. 
-I'm not entirely sure about the hard-coded utility of the currency.
-
--The utility, this is a similar question to why doesn't just someone fork bitcoin and take all their value? it boils down to network effects, if we encourage the most parachain adoption and integration, the network chains reinforce one another and provide the most secure form of consensus and best resource trading market. anyone who tries to overtake us would face similar problems to a BTC clone in terms of network effects. 
+- Its just an encapsulation per data item (or multiple) for capturing info. i.e. imagine i get an edge that matches certain qualities but i don't know another edge that it can be linked to properly (i.e. there's no other piece of data locally that matches the criteria for edge formation,) we may need to put a watcher on that match and continue processing only when an appropriate secondary edge arrives at the node.
 
 ### :closed_book: Combinatorial topology in Distributed Computing (Questions related to Maurice's Text)
 #### a:I->O where I and O are in- and output sets, one instead takes I (resp. O) and constructs a simplex which holds elements of I on the vertices - but also some sort of computing participants in the algorithm. They can talk with each other and this data ought to be captured by the edges of the vertices.
