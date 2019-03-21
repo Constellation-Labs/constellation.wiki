@@ -60,12 +60,14 @@ document folder themselves.
 
 Cardano is a blockchain project with a variant of proof of stake (PoS).
 
-### [RChain](https://www.rchain.coop/), [(github)](https://github.com/rchain/)
+### Projects writing their core implementation in *Scala*
+[RChain](https://www.rchain.coop/), [(github)](https://github.com/rchain/)
+and 
+[Waves](https://wavesplatform.com/), 
+[(github)](https://github.com/wavesplatform/) as well as 
+[V-Systems](https://www.v.systems/), [(github)](https://github.com/virtualeconomy).
 
-RChain is another crypto project that works with Scala. 
-The project also develops a custom functional language ([Rholang](https://github.com/rchain/Rholang)) geared towards distributed computing. 
-
-RChain is a blockchain project with a proof of stake (PoS).
+RChain also develops a custom functional language ([Rholang](https://github.com/rchain/Rholang)) geared towards distributed computing. 
 
 ## :currency_exchange: Cross chain liquidity projects
 
