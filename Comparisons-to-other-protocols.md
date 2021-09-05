@@ -6,7 +6,7 @@ On this page we collect information on relevant related crypto project and outli
 
 The medium article [*How Constellation is different than Blockchain*](https://constellationlabs.io/blog/index.php/how-constellation-is-different-than-blockchain/) discusses commonly used terms and thereby works out what differentiates the approach from most "crypto space projects". 
 A first side-by-side comparison to various such projects is then provided in the online article
-[*Scaling through the HyloChain Consensus Architecture*](http://spec-rationality.com/constellation/). 
+[*Scaling through the HyloChain Consensus Architecture*](https://medium.com/hackernoon/dlt-scaling-through-the-hylochain-consensus-architecture-6970b1773c5b). 
 
 ## :dog2: Docs
 More information on *why* Constellation differs from various approaches discussed here can be found in the [/docs](https://github.com/Constellation-Labs/constellation/tree/dev/docs) and in particular under
