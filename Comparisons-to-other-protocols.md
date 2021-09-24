@@ -10,7 +10,7 @@ A first side-by-side comparison to various such projects is then provided in the
 
 ## :dog2: Docs
 More information on *why* Constellation differs from various approaches discussed here can be found in the [/docs](https://github.com/Constellation-Labs/constellation/tree/dev/docs) and in particular under
-[**/docs/design-choices**](https://github.com/Constellation-Labs/constellation/blob/dev/docs/design-choices.md).
+[**/docs/design-choices**](https://github.com/Constellation-Labs/constellation/blob/dev/docs-gh-pages/design-choices.md).
 
 
 ## :twisted_rightwards_arrows: DAG projects
